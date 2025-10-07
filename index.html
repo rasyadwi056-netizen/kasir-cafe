@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kasir Café Leonardo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>☕ Kasir Café Leonardo</h1>
+
+  <div class="menu">
+    <h2>Menu</h2>
+    <button onclick="tambah('Kopi', 15000)">Kopi - Rp15.000</button>
+    <button onclick="tambah('Teh', 8000)">Teh - Rp8.000</button>
+    <button onclick="tambah('Cappuccino', 18000)">Cappuccino - Rp18.000</button>
+  </div>
+
+  <div class="keranjang">
+    <h2>Keranjang Pesanan</h2>
+    <ul id="daftar"></ul>
+    <p>Total: Rp<span id="total">0</span></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
